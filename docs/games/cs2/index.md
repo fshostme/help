@@ -52,7 +52,7 @@ Pro servers come with a set of plugins. Some run from the start and some are swi
 | Feature | Free | Pro |
 |---------|------|-----|
 | RCON access | Yes | Yes |
-| VAC on or off | Yes | Yes |
+| VAC on or off | No | Yes |
 | Official maps | Yes | Yes |
 | Steam Workshop maps and collections | No | Yes |
 | Choose the game mode in the panel | No | Yes |
