@@ -43,9 +43,9 @@ The prefixes `!` and `/` are interchangeable for chat commands. The `.` prefix o
 :::
 
 ::: details Admin commands do not work on my Pro server
-Admins are added in the Pro Panel under **Settings** → **Server admins**. After adding or editing an admin, click **Reload in-game**. Otherwise the server keeps the old admin list until the next restart.
+Admins are added in the Pro Panel under **Settings** → **Server admins**. After adding or editing an admin, click **Reload admins**. Otherwise the server keeps the old admin list until the next restart.
 
-Also check that you used your 17-digit SteamID64 and the right flags. See [Become a Server Admin](/games/cs2/become-admin#troubleshooting).
+Also check that you used your 17-digit SteamID64 and the right flags, or **Full access**. See [Become a Server Admin](/games/cs2/become-admin#troubleshooting).
 :::
 
 ::: details Admin commands do not work on my free server

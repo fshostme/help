@@ -60,7 +60,6 @@ These addons are managed automatically by FSHOST. No manual installation is need
 | Plugin | Free | Pro | Description |
 |--------|------|-----|-------------|
 | [CS2-SimpleAdmin](/games/cs2/plugins/cs2-simpleadmin) | No | Yes | Ban, kick, gag, mute and manage players |
-| [FSH-AdminManager](/games/cs2/plugins/adminmanager) | No | Yes | Admin roles and the **Server admins** page in the Pro Panel |
 | css_rcon (CS2Rcon) | No | Yes | Run server commands from chat with `!rcon` |
 | [FakeRcon](#fake-rcon) | Yes | Yes | RCON from your game console with `fake_rcon` |
 | [Discord Demo Links](/games/cs2/plugins/cstv-discord) | No | Yes | Post demo download links to Discord |
@@ -89,7 +88,6 @@ Every plugin in the table above is installed on a Pro server, but not every plug
 These run from the first boot, with no action needed:
 
 - CS2-SimpleAdmin and CS2-SimpleAdmin Fun Commands
-- FSH-AdminManager
 - css_rcon (CS2Rcon)
 - MatchZy
 - Custom Commands
@@ -152,7 +150,6 @@ Changes the map from chat. Needs the `g` (map) admin flag.
 Each of these has its own page:
 
 - [CS2-SimpleAdmin](/games/cs2/plugins/cs2-simpleadmin) - Admin commands
-- [FSH-AdminManager](/games/cs2/plugins/adminmanager) - Admin roles and permission flags
 - [MatchZy](/games/cs2/plugins/matchzy) - Matches and practice mode
 - [Deathmatch](/games/cs2/plugins/deathmatch), [Retakes](/games/cs2/plugins/retakes) and [OpenPrefirePrac](/games/cs2/plugins/prefire) - Game modes
 - [WeaponPaints](/games/cs2/plugins/weapon-skins) - Weapon skins

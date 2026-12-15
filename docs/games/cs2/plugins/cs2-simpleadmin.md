@@ -14,7 +14,7 @@ CS2-SimpleAdmin is available on Pro servers only.
 
 CS2-SimpleAdmin loads when the server starts, together with its Fun Commands module. It gives admins commands and an in-game menu for punishing and managing players. FSHOST runs a build of [daffyyyy/CS2-SimpleAdmin](https://github.com/daffyyyy/CS2-SimpleAdmin).
 
-Who is an admin, and with which flags, is set on the **Server admins** page in the Pro Panel. See [Become a Server Admin](/games/cs2/become-admin) and [FSH-AdminManager](/games/cs2/plugins/adminmanager#permission-flags).
+Who is an admin, and with which flags, is set on the **Server admins** page in the Pro Panel. See [Become a Server Admin](/games/cs2/become-admin). Its [Permission Flags](/games/cs2/become-admin#permission-flags) table shows which flag each letter on this page stands for.
 
 ::: info Command Prefixes
 The `!` and `/` prefixes are interchangeable in chat. This page writes the commands with `!`, for example `!ban`. In the console, type the same command with `css_` in front, for example `css_ban`.
@@ -142,5 +142,4 @@ Unban them with `!unban <steamid64>`. The owner can also send `css_unban <steami
 ## Related Pages
 
 - [Become a Server Admin](/games/cs2/become-admin) - Add admins and set flags
-- [FSH-AdminManager](/games/cs2/plugins/adminmanager) - Admin roles and permission flags
 - [RCON](/games/cs2/rcon) - Run server commands from your game console
