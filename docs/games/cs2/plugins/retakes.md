@@ -1,5 +1,5 @@
 ---
-description: "Bomb site retake practice on your CS2 Pro server with Retakes and RetakesAllocator: how to start it, weapon commands and the spawn editor."
+description: "Bomb site retake practice on your CS2 Pro server with Retakes and RetakesAllocator: how to start it, weapon commands, ready setups and the spawn editor."
 ---
 
 # Retakes Plugin
@@ -77,6 +77,70 @@ See [Become a Server Admin](/games/cs2/become-admin) for admin flags.
 | `!forcebombsitestop` | `z` | Goes back to random bomb sites |
 | `!setnextround <P\|H\|F>` | `z` | Sets the next round to Pistol, HalfBuy or FullBuy |
 
+### Ready Setups
+
+A ready setup changes the weapon pool and the round types in one command. It needs the `z` (root) flag.
+
+```bash
+!gpsetup pistolonly
+```
+
+| Setup | Weapons | Pistol / HalfBuy / FullBuy |
+|-------|---------|----------------------------|
+| `pistolonly` | Pistols only | 100 / 0 / 0 |
+| `standard` | AK-47, M4A4, M4A1-S, FAMAS, Galil AR, AWP, MAC-10, MP9 and the common pistols | 15 / 25 / 60 |
+| `fullbuy` | Same as `standard` | 0 / 0 / 100 |
+| `nosnipers` | Every weapon except AWP, SSG 08, SCAR-20 and G3SG1 | 15 / 25 / 60 |
+| `default` | Every weapon | 15 / 25 / 60 |
+
+`!gpsetup` on its own lists the setups. To go back to normal, type `!gpsetup default`.
+
+::: tip Changes are saved
+A setup is saved on the server. It stays after a map change or a restart, until an admin changes it again.
+:::
+
+### Round Type Mix
+
+`!gprounds` sets how often each round type is played. It needs the `z` (root) flag and applies from the next round.
+
+| Command | What it does |
+|---------|--------------|
+| `!gprounds` | Shows the current mix |
+| `!gprounds pistol` | Pistol rounds only |
+| `!gprounds halfbuy` | HalfBuy rounds only |
+| `!gprounds fullbuy` | FullBuy rounds only |
+| `!gprounds mixed` | 15% Pistol, 25% HalfBuy, 60% FullBuy |
+| `!gprounds 20 30 50` | Your own percentages for Pistol, HalfBuy and FullBuy. They must add up to 100 |
+
+The mix is saved like a setup. `!setnextround` only changes the next round and is not saved.
+
+### Weapon Pool
+
+The weapon pool is the list of weapons the server hands out and players can pick with `!guns`. These commands need the `z` (root) flag.
+
+| Command | What it does |
+|---------|--------------|
+| `!gpool` | Opens a menu with ready setups, round types, the weapon categories and presets. `!weaponpool` does the same |
+| `!gpon <weapon...>` | Turns one or more weapons on, for example `!gpon ak47 m4a4 awp` |
+| `!gpoff <weapon...>` | Turns one or more weapons off, for example `!gpoff ump ssg08 scar20 g3sg1` |
+| `!gpt <weapon> [on\|off]` | Turns one weapon on or off. Without `on` or `off` it toggles |
+| `!gpreset <name>` | Replaces the pool with a preset. `!gpreset` on its own lists them |
+| `!gphelp` | Lists every command in this section with examples |
+
+| Preset | Weapons |
+|--------|---------|
+| `pistols` | Pistols only |
+| `standard` | AK-47, M4A4, M4A1-S, FAMAS, Galil AR, AWP, MAC-10, MP9, Glock, USP-S, P2000, P250, Tec-9, Five-SeveN, Desert Eagle |
+| `nosnipers` | Every weapon except AWP, SSG 08, SCAR-20 and G3SG1 |
+| `noauto` | Every weapon except SCAR-20 and G3SG1 |
+| `all` | Every weapon |
+
+Weapon names are forgiving: `ump` and `UMP-45`, `ssg08` and `scout` all work. `!gpon` and `!gpoff` change nothing when one of the names is unknown, so a typo never applies half a list.
+
+A preset changes only the weapons. `!gpreset pistols` still leaves HalfBuy and FullBuy rounds in the mix, so use `!gpsetup pistolonly` for a pistol only server.
+
+The owner can also send these commands in the **Console** tab of the Pro Panel with `css_` in place of `!`, for example `css_gpsetup pistolonly`.
+
 ### Spawn Editor
 
 The spawn editor needs the `z` (root) flag.
@@ -107,6 +171,14 @@ A spawn too close to an existing one is refused.
 
 ::: details The weapon menu does not open
 Type `!guns` or `/guns` on its own in chat, with nothing after it. For the menu in the middle of the screen, type `!gunsmenu`.
+:::
+
+::: details How do I change the weapons or make the server pistol only?
+You do not need file access. An admin with the `z` (root) flag types `!gpsetup pistolonly` in chat, or `!gpool` for the menu. See [Ready Setups](#ready-setups) and [Weapon Pool](#weapon-pool). `!gpsetup default` brings every weapon back.
+:::
+
+::: details A warning says a round type has no weapon left
+Every weapon of that round type is turned off for a team, for example all SMGs and shotguns on HalfBuy rounds. Turn a weapon back on with `!gpon`, or type `!gpsetup default` to restore every weapon.
 :::
 
 ::: details Retakes stopped after a map change
