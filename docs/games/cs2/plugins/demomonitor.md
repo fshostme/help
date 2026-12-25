@@ -46,7 +46,7 @@ If a file with the same name is already in `demos`, the new one replaces it.
 3. **Check the age.** Demos older than 7 days are deleted automatically
 4. **Check that CSTV is on** in **Game settings**, see [CSTV](/games/cs2/cstv#enabling-cstv)
 
-Still missing? Open a ticket on [Pro Support](https://fshost.me/pro/support) with the server number and roughly when the demo was recorded.
+Still missing? Open a ticket on [Pro Support](https://fshost.me/pro/support) with the ServerID and roughly when the demo was recorded.
 :::
 
 ::: details An older demo disappeared after I recorded a new one

@@ -67,8 +67,8 @@ Without FastDL, players download custom files through the game server, which is 
 
    ![FastDL box on the Files tab](https://help.fshost.me/img/pro-cs16-fastdl.png)
 
-   The URL has the form `http://X.fsho.st/ServerID/fastdl`. `X.fsho.st` is the address of the [location](/network/locations) your CS 1.6 Pro server runs in, for example our server in Frankfurt or Helsinki. Each location has its own address, and it is the same as the FTP **Host**. `ServerID` is your server number, the number in **P1234**. Always copy your own URL from the **Files** tab. On this page we use `http://X.fsho.st/1234/fastdl` as the example, so replace it with yours
-3. Open your config template `cstrike/cfg/pro/fshost_template_1234.cfg`. See [Config Files](/games/cs16/config-files) for why you edit this file
+   The URL has the form `http://X.fsho.st/ServerID/fastdl`. `X.fsho.st` is the address of the [location](/network/locations) your CS 1.6 Pro server runs in, for example our server in Frankfurt or Helsinki. Each location has its own address, and it is the same as the FTP **Host**. `ServerID` is the number in **P1234**. Always copy your own URL from the **Files** tab. On this page we use `http://X.fsho.st/1234/fastdl` as the example, so replace it with yours
+3. Open your config template `/p1234/cstrike/cfg/pro/fshost_template_1234.cfg`. See [Config Files](/games/cs16/config-files) for why you edit this file
 4. Replace the default URL in the `sv_downloadurl` line with yours:
 
 ```bash

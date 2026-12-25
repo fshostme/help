@@ -14,12 +14,15 @@ Config files are edited over [FTP](/servers/pro/ftp), which is only available on
 
 Your server does not use `server.cfg`. It loads its own config from the `cfg/pro` folder, and the Pro Panel builds that file for you.
 
-Over FTP, the folder is `cstrike/cfg/pro`. It holds two files for your server, where `1234` stands for your server number (the number in **P1234**):
+Over FTP, the folder is `/p1234/cstrike/cfg/pro/`. It holds three config files that look alike, where `1234` stands for your ServerID (the number in **P1234**):
 
-| File | What it is |
-|------|------------|
-| `fshost_template_1234.cfg` | Your template. **Edit this one.** |
-| `<random>_1234.cfg` | The file the server loads. It starts with 12 random letters and digits. Do not edit it |
+| File | What it is | Edit it? |
+|------|------------|----------|
+| `fshost_template_1234.cfg` | Your template, with your ServerID at the end | **Yes, this one** |
+| `<random>_1234.cfg` | The file the server loads. It starts with 12 random letters and digits and ends with your ServerID | No, it is rebuilt from your template |
+| `fshost_template.cfg` | Our default template, with no number. Your server does not read it | No |
+
+The **Files** tab shows the exact names for your server in the **Help** box, under **Which config file do I edit?**
 
 Each time you click **Save changes** in **Game settings**, the panel copies your template over the loaded file and fills in your hostname. Anything you changed in the loaded file is lost.
 
@@ -47,7 +50,7 @@ FTP is set up on request. See [FTP Access](/servers/pro/ftp) for how to ask for 
 
 ## Step 2: Download a Backup
 
-Open `cstrike/cfg/pro`, download `fshost_template_1234.cfg` and keep the copy on your computer. If a change breaks something, upload the copy again. A server reinstall resets the template, so keep your copy after every change. See [Before You Modify Files](/servers/pro/before-you-modify).
+Open `/p1234/cstrike/cfg/pro/`, download `fshost_template_1234.cfg` and keep the copy on your computer. If a change breaks something, upload the copy again. A server reinstall resets the template, so keep your copy after every change. See [Before You Modify Files](/servers/pro/before-you-modify).
 
 ## Step 3: Edit the Template
 

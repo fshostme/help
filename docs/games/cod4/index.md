@@ -27,6 +27,7 @@ Follow the path for the server you have.
 ## Guides
 
 - [RCON Commands](/games/cod4/rcon) - Maps, game modes, map rotation, hostname, password, kicks and bans
+- [Custom Mod and Config](/games/cod4/custom-mod) - Pro only: upload your own mod and create the `pServerID.cfg` server config
 
 ## Game Modes
 
@@ -68,7 +69,7 @@ Pick a mod when you create the server. Each page covers its settings and command
 | Cracked (players without a valid CD key) | Yes | Yes |
 | PunkBuster on or off | Yes | Yes |
 | Change the mod after creation | No | Yes |
-| Your own custom mod | No | Yes |
+| [Your own custom mod](/games/cod4/custom-mod) | No | Yes |
 | CoD4x or CODTV auth token for master server listing | No | Yes |
 | **Disable IPv6** and **Enable cheats** settings | No | Yes |
 | FTP access and FastDL (on request) | No | Yes |

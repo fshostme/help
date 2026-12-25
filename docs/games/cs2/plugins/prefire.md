@@ -121,6 +121,6 @@ Either someone is practicing a route right now, or the map has no routes. Wait u
 
 ## Related Pages
 
-- [MatchZy](/games/cs2/plugins/matchzy) - Practice mode with grenade and spawn tools
+- [MatchZy Practice Mode](/games/cs2/plugins/matchzy-practice) - Practice mode with grenade and spawn tools
 - [Pro Server Commands](/games/cs2/commands) - Game mode commands
 - [Become a Server Admin](/games/cs2/become-admin) - Admin flags

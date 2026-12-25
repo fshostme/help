@@ -244,7 +244,8 @@ export default defineConfig({
       ]),
       '/games/cod2/': gameSidebar('Call of Duty 2', [
         { text: 'Overview', link: '/games/cod2/' },
-        { text: 'RCON Commands', link: '/games/cod2/rcon' }
+        { text: 'RCON Commands', link: '/games/cod2/rcon' },
+        { text: 'Custom Mod and Config ' + proBadge, link: '/games/cod2/custom-mod' }
       ]),
       '/games/cod4/': [
         {
@@ -262,7 +263,8 @@ export default defineConfig({
             { text: 'FPSChallenge.eu Promod', link: '/games/cod4/mods/fps-promod' },
             { text: 'GunGame', link: '/games/cod4/mods/gungame' },
             { text: 'CoDJumper', link: '/games/cod4/mods/codjumper' },
-            { text: 'Stock Custom Maps', link: '/games/cod4/mods/stock-custom-maps' }
+            { text: 'Stock Custom Maps', link: '/games/cod4/mods/stock-custom-maps' },
+            { text: 'Custom Mod and Config ' + proBadge, link: '/games/cod4/custom-mod' }
           ]
         },
         { text: 'Other Games', collapsed: true, items: gameLinks },
@@ -272,7 +274,8 @@ export default defineConfig({
         {
           text: 'CS2 Documentation',
           items: [
-            { text: 'Overview', link: '/games/cs2/' }
+            { text: 'Overview', link: '/games/cs2/' },
+            { text: 'Admins and Commands ' + proBadge, link: '/games/cs2/admins-and-commands' }
           ]
         },
         {
@@ -313,6 +316,8 @@ export default defineConfig({
               collapsed: true,
               items: [
                 { text: 'MatchZy', link: '/games/cs2/plugins/matchzy' },
+                { text: 'MatchZy Practice Mode', link: '/games/cs2/plugins/matchzy-practice' },
+                { text: 'MatchZy Coaching', link: '/games/cs2/plugins/matchzy-coaching' },
                 { text: 'Deathmatch', link: '/games/cs2/plugins/deathmatch' },
                 { text: 'Retakes', link: '/games/cs2/plugins/retakes' },
                 { text: 'Prefire Practice', link: '/games/cs2/plugins/prefire' }

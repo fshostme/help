@@ -26,6 +26,7 @@ Follow the path for the server you have.
 ## Guides
 
 - [RCON Commands](/games/cod2/rcon) - Maps, game modes, hostname, password, friendly fire and player management
+- [Custom Mod and Config](/games/cod2/custom-mod) - Pro only: upload your own mod and create the `pServerID.cfg` server config
 
 ## Game Modes
 
@@ -56,7 +57,7 @@ The new game mode only takes effect after `/rcon map_restart` or a map change.
 | Cracked (players without a valid CD key) | Yes | Yes |
 | PunkBuster on or off | Yes | Yes |
 | Change the mod after creation | No | Yes |
-| Your own custom mod | No | Yes |
+| [Your own custom mod](/games/cod2/custom-mod) | No | Yes |
 | FTP access and FastDL (on request) | No | Yes |
 | Hostname advert required | Yes | No |
 

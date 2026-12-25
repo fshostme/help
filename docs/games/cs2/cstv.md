@@ -104,7 +104,7 @@ Work through these in order:
 3. **Check that CSTV is on.** Without CSTV nothing is recorded. See [Enabling CSTV](#enabling-cstv).
 4. **Check that a recording was started.** Use MatchZy or `fake_rcon tv_record`. See [Recording Demos](#recording-demos).
 
-Still missing? Open a ticket on [Pro Support](https://fshost.me/pro/support) with the server number and roughly when the demo was recorded.
+Still missing? Open a ticket on [Pro Support](https://fshost.me/pro/support) with the ServerID and roughly when the demo was recorded.
 :::
 
 ::: details The demo will not play

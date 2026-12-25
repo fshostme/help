@@ -111,7 +111,8 @@ For commands from the developer console, see [RCON Commands](/games/cs2/rcon).
 
 Each plugin has its own commands:
 
-- [MatchZy](/games/cs2/plugins/matchzy) - Ready, pause and practice commands
+- [MatchZy](/games/cs2/plugins/matchzy) - Ready, pause and match commands
+- [MatchZy Practice Mode](/games/cs2/plugins/matchzy-practice) - Grenade, bot and spawn commands
 - [CS2-SimpleAdmin](/games/cs2/plugins/cs2-simpleadmin) - Kick, ban, mute and other admin commands
 - [WeaponPaints](/games/cs2/plugins/weapon-skins) - Weapon skins
 - [Custom Commands](/games/cs2/plugins/customcommands) - Make your own chat commands. The mode commands on this page are Custom Commands files
