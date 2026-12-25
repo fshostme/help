@@ -22,8 +22,6 @@ Over FTP, the folder is `/p1234/cstrike/cfg/pro/`. It holds three config files t
 | `<random>_1234.cfg` | The file the server loads. It starts with 12 random letters and digits and ends with your ServerID | No, it is rebuilt from your template |
 | `fshost_template.cfg` | Our default template, with no number. Your server does not read it | No |
 
-The **Files** tab shows the exact names for your server in the **Help** box, under **Which config file do I edit?**
-
 Each time you click **Save changes** in **Game settings**, the panel copies your template over the loaded file and fills in your hostname. Anything you changed in the loaded file is lost.
 
 ::: danger Edit the Template

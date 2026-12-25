@@ -25,7 +25,7 @@ Your config file and your mod are only loaded while **Mod** is set to **Pro - Cu
 The config file is not there from the start. The server runs `pServerID.cfg` and nothing else. If the file is missing or has another name, the server starts with the game's default settings: no map rotation and none of your mod settings.
 :::
 
-Your ServerID is the number in **P1234** at the top of your server's page, so server P1234 runs `p1234.cfg`. The **Files** tab shows the exact file name and folder for your server in the **Help** box, under **Set up a custom mod and config**.
+Your ServerID is the number in **P1234** at the top of your server's page, so server P1234 runs `p1234.cfg`.
 
 ## Step 1: Switch to Pro - Custom
 
@@ -45,15 +45,15 @@ The **Version** setting still applies. A mod made for CoD4x needs **v20 CoD4x** 
 
 Open a ticket with the **FTP** category and say that you want to run a custom mod. We check that **Mod** is set to **Pro - Custom** and then set up FTP with a `server` folder, which holds your whole server, including its `main` and `mods` folders. See [FTP Access](/servers/pro/ftp) for the full steps and how to connect.
 
-Until then, the **Files** tab says **Set Mod to Pro - Custom first**.
-
 ## Step 3: Upload Your Mod
 
 1. Connect with FTP and open your server folder, for example `p1234`
-2. Open `server`, then `mods`
+2. Open `server`, then `mods`. The `mods` folder is empty from the start
 3. Upload your mod as one folder, for example `my_mod`
 
 Use a folder name with only letters, numbers, dashes and underscores, and no more than 25 characters. Remember how it is spelled, including upper and lower case.
+
+FTP refuses files ending in `.sh`, `.exe`, `.bat`, `.cmd` or `.ps1`, and files whose name starts with a dot. If your mod comes with such files, leave them out.
 
 If you also want to upload your own custom maps, say so on your ticket and we set that up with you.
 
@@ -62,6 +62,10 @@ If you also want to upload your own custom maps, say so on your ticket and we se
 1. On your own computer, create a text file named after your ServerID, for example `p1234.cfg`
 2. Add your settings. You can start from the example below
 3. Upload it to `server/main`, for example `/p1234/server/main/p1234.cfg`
+
+::: tip The main Folder Looks Empty
+Over FTP, `main` is empty apart from a `README.txt`. That is normal. The game's own files, such as `iw_00.iwd`, are not shown over FTP, but the server still loads them. Just upload your `p1234.cfg` to `main`.
+:::
 
 ```bash
 // p1234.cfg - replace 1234 with your ServerID

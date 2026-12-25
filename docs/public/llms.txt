@@ -1,0 +1,82 @@
+# FSHOST.me Help
+
+> Help site for FSHOST.me game server hosting. Covers Free and Pro servers for Counter-Strike 2, Counter-Strike 1.6, CS:GO and Call of Duty 1, 2 and 4: creating a server, becoming admin, RCON, plugins, FTP, billing and troubleshooting.
+
+Free and Pro servers differ. Pages say which one they cover. Pro servers are managed in the Pro Panel at https://fshost.me/pro/servers. In CS2 chat commands, the `.`, `!` and `/` prefixes are interchangeable for most commands.
+
+## CS2 Pro Servers
+
+- [CS2 Pro: Admins and In-Game Commands](https://help.fshost.me/games/cs2/admins-and-commands): Start here. Add yourself as admin under Settings, Server admins, then use .help, .prac and .clear. What FSHOST supports. FTP is not enabled automatically and must be requested
+- [Become a Server Admin](https://help.fshost.me/games/cs2/become-admin): Add admins in the Pro Panel, permission flags, immunity and admins.json
+- [Pro Server Commands](https://help.fshost.me/games/cs2/commands): Chat commands for game modes, maps, Workshop maps and server commands
+- [CS2 Server Addons & Plugins](https://help.fshost.me/games/cs2/plugins): Preinstalled addons and plugins, which load at start and how to enable the rest
+- [MatchZy](https://help.fshost.me/games/cs2/plugins/matchzy): Matches and scrims: quick start, match commands, pauses, backups and settings
+- [MatchZy Practice Mode](https://help.fshost.me/games/cs2/plugins/matchzy-practice): Grenade lineups, bots, recordings and every practice command
+- [MatchZy Coaching](https://help.fshost.me/games/cs2/plugins/matchzy-coaching): Who can coach, coaches in a match config and viewing spots
+- [CS2-SimpleAdmin](https://help.fshost.me/games/cs2/plugins/cs2-simpleadmin): Ban, kick, gag and mute commands with the flag each needs
+- [Custom Commands](https://help.fshost.me/games/cs2/plugins/customcommands): Create your own chat commands with JSON files
+- [Deathmatch](https://help.fshost.me/games/cs2/plugins/deathmatch): Free-for-all deathmatch mode and its commands
+- [Retakes](https://help.fshost.me/games/cs2/plugins/retakes): Bomb site retake practice and weapon commands
+- [Prefire Practice](https://help.fshost.me/games/cs2/plugins/prefire): Prefire routes against bots with OpenPrefirePrac
+- [WeaponPaints (Skins)](https://help.fshost.me/games/cs2/plugins/weapon-skins): Weapon skins, knives, gloves and agents
+- [CSTV](https://help.fshost.me/games/cs2/cstv): Spectating, demo recording and downloading demos
+- [Config Files](https://help.fshost.me/games/cs2/config-files): Which config file to edit and when changes take effect
+- [Workshop Maps](https://help.fshost.me/games/cs2/workshop-maps): Steam Workshop maps and collections
+- [Automation](https://help.fshost.me/games/cs2/automation): Automatic game updates, scheduled restarts and stop when empty
+
+## CS2 General
+
+- [Counter-Strike 2](https://help.fshost.me/games/cs2/): Overview of CS2 on FSHOST with a Free vs Pro comparison
+- [Free Server Commands](https://help.fshost.me/games/cs2/commands-free): Changing map on a Free server and what Free servers do not include
+- [RCON Commands](https://help.fshost.me/games/cs2/rcon): Logging in to RCON with fake_rcon and running commands
+
+## Getting Started
+
+- [Getting Started](https://help.fshost.me/getting-started): From a new account to a running server
+- [Free vs Pro Servers](https://help.fshost.me/servers/free-vs-pro): Cost, uptime, slots, ads, support, plugins and FTP compared
+- [Creating a Free Server](https://help.fshost.me/servers/free/creating-server): Create a free server and join within 5 minutes
+- [Creating a Pro Server](https://help.fshost.me/servers/pro/creating-server): Create, pay for, configure and start a Pro server
+- [Frequently Asked Questions](https://help.fshost.me/faq): Common questions on Free and Pro servers, pricing and support
+- [Supported Games](https://help.fshost.me/games/): Every hosted game with Free and Pro availability
+
+## Pro Server Management
+
+- [Managing Your Server](https://help.fshost.me/servers/pro/managing-server): Server page tabs, start, stop, restart and game settings
+- [Console Access](https://help.fshost.me/servers/pro/console): Watching server output and sending commands in the Pro Panel
+- [FTP Access](https://help.fshost.me/servers/pro/ftp): FTP is not enabled automatically. Request it on a support ticket, opened on the website or through Discord. Login details and FTP clients
+- [File Manager](https://help.fshost.me/servers/pro/file-manager): Folders reachable over FTP per game and accepted file types
+- [Before You Modify Files](https://help.fshost.me/servers/pro/before-you-modify): Backups and safe changes before installing plugins or editing configs
+- [Team Access](https://help.fshost.me/servers/pro/team-access): Sharing a Pro server with teammates
+- [Support Tickets](https://help.fshost.me/servers/pro/support): Opening a ticket and what to include
+- [Billing and Top-Up](https://help.fshost.me/servers/pro/billing): Balance, monthly charges, renewals, deletion and refunds
+- [Server Moves](https://help.fshost.me/servers/pro/server-moves): Moving a Pro server to another location
+- [Account and Security](https://help.fshost.me/account): Email, password, two factor authentication and devices
+
+## Other Games
+
+- [Counter-Strike 1.6](https://help.fshost.me/games/cs16/): Overview, RCON, admin, plugins and maps
+- [CS 1.6 Become Admin](https://help.fshost.me/games/cs16/becomeadmin): AMX Mod X admin through RCON or users.ini
+- [CS 1.6 RCON Commands](https://help.fshost.me/games/cs16/rcon): Maps, players, settings and bots
+- [CS 1.6 Config Files](https://help.fshost.me/games/cs16/config-files): Pro only. Which config file to edit over FTP and when changes take effect
+- [CS:GO](https://help.fshost.me/games/csgo/): Guides for CS:GO Pro servers
+- [Call of Duty](https://help.fshost.me/games/cod/): Connect, RCON, maps and game modes
+- [Call of Duty 2](https://help.fshost.me/games/cod2/): Connect, RCON, maps and game modes
+- [CoD2 Custom Mod and Config](https://help.fshost.me/games/cod2/custom-mod): Pro only. Set Mod to Pro - Custom, request FTP, upload a mod and create the pServerID.cfg config
+- [Call of Duty 4: Modern Warfare](https://help.fshost.me/games/cod4/): Connect, RCON, maps, game modes and mods
+- [CoD4 Custom Mod and Config](https://help.fshost.me/games/cod4/custom-mod): Pro only. Set Mod to Pro - Custom, request FTP, upload a mod and create the pServerID.cfg config
+- [RCON (Remote Console)](https://help.fshost.me/rcon): What RCON is and where to find the RCON password
+
+## Troubleshooting
+
+- [Troubleshooting](https://help.fshost.me/troubleshooting/): Find a fix by symptom
+- [RCON and Admin Problems](https://help.fshost.me/troubleshooting/rcon-and-admin): RCON or admin commands that do not work
+- [Pro Files and Plugins](https://help.fshost.me/troubleshooting/files-and-plugins): FTP logins, config and plugin changes without effect, missing demos
+- [Server Problems](https://help.fshost.me/troubleshooting/server-problems): Server will not start, stops or crashes
+- [Connection Problems](https://help.fshost.me/troubleshooting/connection): Connection Failed, version mismatch and high ping
+
+## Optional
+
+- [Server Locations](https://help.fshost.me/network/locations): Locations and which take Free or Pro servers
+- [Ping Test](https://help.fshost.me/network/ping-test): Test ping to each location
+- [MTR Report](https://help.fshost.me/network/mtr): Run and send an MTR report for lag or packet loss
+- [News & Updates](https://help.fshost.me/news/): Announcements and pricing changes
