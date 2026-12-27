@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
+import { parseNewsDate } from '../newsDate'
 
 interface NewsArticle {
   title: string
@@ -20,11 +21,8 @@ const news = computed<NewsArticle[]>(() => {
       description: module.__pageData?.frontmatter?.description || ''
     }))
     .sort((a, b) => {
-      // Sort by date descending (newest first)
-      if (a.date && b.date) {
-        return new Date(b.date).getTime() - new Date(a.date).getTime()
-      }
-      return 0
+      // Newest first. A post without a readable date goes last.
+      return (parseNewsDate(b.date)?.getTime() ?? 0) - (parseNewsDate(a.date)?.getTime() ?? 0)
     })
 })
 </script>

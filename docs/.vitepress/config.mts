@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { writeNewsFeed } from './newsFeed'
 
 const siteUrl = 'https://help.fshost.me'
 
@@ -134,8 +135,14 @@ export default defineConfig({
     ['meta', { property: 'og:site_name', content: 'FSHOST Help' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { name: 'twitter:card', content: 'summary' }],
-    ['meta', { name: 'twitter:site', content: '@fshostme' }]
+    ['meta', { name: 'twitter:site', content: '@fshostme' }],
+    ['link', { rel: 'alternate', type: 'application/rss+xml', title: 'FSHOST News', href: '/news/feed.xml' }]
   ],
+
+  // The news feed (/news/feed.xml) is written from the posts in docs/news.
+  async buildEnd(config) {
+    await writeNewsFeed(config, siteUrl)
+  },
 
   // Per-page canonical URL and Open Graph tags, so links shared on Discord and
   // X show the page title and description. A page sets its own description in
